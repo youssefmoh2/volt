@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoltFix | صيانة أجهزة كهربائية منزلية</title>
+  <meta name="description" content="VoltFix شركة صيانة أجهزة كهربائية منزلية بخدمة فاخرة وسريعة على مدار الساعة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-label="Loading">
+    <div class="loader__ring"></div>
+    <div class="loader__brand">VoltFix</div>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="VoltFix Home">
+        <span class="brand__mark"><i class="fa-solid fa-bolt"></i></span>
+        <span>VoltFix</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <a href="#services">الخدمات</a>
+        <a href="#why">لماذا نحن</a>
+        <a href="#booking">الحجز</a>
+        <a href="#reviews">آراء العملاء</a>
+        <a href="#faq">الأسئلة</a>
+      </div>
+
+      <a class="btn btn--sm btn--primary nav-cta" href="#booking">
+        <i class="fa-solid fa-calendar-check"></i>
+        احجز الآن
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero__orb hero__orb--one"></div>
+      <div class="hero__orb hero__orb--two"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__copy reveal">
+          <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> صيانة منزلية بمعايير عالمية</span>
+          <h1 id="hero-title">VoltFix تعيد أجهزتك للعمل بأداء أقوى</h1>
+          <p>فنيون معتمدون، تشخيص ذكي، قطع غيار موثوقة، وزيارات سريعة تجعل تجربة الصيانة راقية من أول اتصال حتى آخر اختبار.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary magnetic" href="#booking">
+              <i class="fa-solid fa-bolt-lightning"></i>
+              ابدأ الحجز
+            </a>
+            <a class="btn btn--ghost magnetic" href="#services">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              اكتشف خدماتنا
+            </a>
+          </div>
+          <div class="trust-strip" aria-label="VoltFix trust indicators">
+            <span><i class="fa-solid fa-shield-halved"></i> ضمان مكتوب</span>
+            <span><i class="fa-solid fa-clock"></i> وصول سريع</span>
+            <span><i class="fa-solid fa-headset"></i> دعم 24/7</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal--delay">
+          <div class="device-stage">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=85" alt="فني صيانة يفحص جهاز كهربائي" class="hero-img">
+            <div class="floating-card floating-card--top">
+              <i class="fa-solid fa-temperature-low"></i>
+              <span>تشخيص دقيق</span>
+            </div>
+            <div class="floating-card floating-card--bottom">
+              <i class="fa-solid fa-wave-square"></i>
+              <span>أداء مستقر</span>
+            </div>
+            <div class="energy-line"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">خدمات VoltFix</span>
+          <h2 id="services-title">صيانة شاملة لكل جهاز مهم في بيتك</h2>
+          <p>كل خدمة مصممة لتكون سريعة، نظيفة، ومضمونة بتجربة عميل تليق بعلامة Premium.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal tilt-card">
+            <i class="fa-solid fa-snowflake"></i>
+            <h3>صيانة الثلاجات</h3>
+            <p>حل مشاكل التبريد، التسريب، الضوضاء، وتغيير الثرموستات والكمبروسر.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <i class="fa-solid fa-soap"></i>
+            <h3>الغسالات</h3>
+            <p>إصلاح العصر، الطلمبات، اللوحات الإلكترونية، وتسريب المياه بدقة عالية.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <i class="fa-solid fa-wind"></i>
+            <h3>التكييفات</h3>
+            <p>تنظيف، شحن فريون، كشف تسريب، وصيانة دورية لأفضل كفاءة تبريد.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <i class="fa-solid fa-tv"></i>
+            <h3>الشاشات</h3>
+            <p>معالجة مشاكل الصورة، الصوت، الباور، والـ Backlight بمعدات متخصصة.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <i class="fa-solid fa-fire-burner"></i>
+            <h3>البوتاجازات</h3>
+            <p>ضبط الشعلة، إصلاح الإشعال، معالجة التسريب، وصيانة الأمان الحراري.</p>
+          </article>
+          <article class="service-card reveal tilt-card">
+            <i class="fa-solid fa-microchip"></i>
+            <h3>الميكروويف</h3>
+            <p>إصلاح التسخين، الطبق الدوار، المفاتيح، والفيوزات بأمان كامل.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why section" id="why" aria-labelledby="why-title">
+      <div class="container why__layout">
+        <div class="why__copy reveal">
+          <span class="eyebrow">لماذا تختارنا</span>
+          <h2 id="why-title">نظام صيانة أسرع وأذكى وأكثر شفافية</h2>
+          <p>نستخدم مسار عمل واضح: حجز فوري، فحص احترافي، عرض تكلفة قبل التنفيذ، ثم اختبار نهائي وتسليم تقرير مبسط للعميل.</p>
+          <a class="btn btn--ghost" href="#booking">
+            <i class="fa-solid fa-arrow-left-long"></i>
+            احجز زيارة فني
+          </a>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <span class="stat-number" data-target="15000" data-prefix="+">0</span>
+            <p>عميل</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="30000" data-prefix="+">0</span>
+            <p>جهاز تم إصلاحه</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="98" data-suffix="%">0</span>
+            <p>رضا العملاء</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="24" data-suffix="/7">0</span>
+            <p>خدمة مستمرة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking section" id="booking" aria-labelledby="booking-title">
+      <div class="container booking__layout">
+        <div class="booking__panel reveal">
+          <span class="eyebrow">احجز الآن</span>
+          <h2 id="booking-title">زيارة صيانة بضغطة واحدة</h2>
+          <form class="booking-form">
+            <label>
+              <span>الاسم</span>
+              <input type="text" name="name" placeholder="اكتب اسمك" required>
+            </label>
+            <label>
+              <span>الهاتف</span>
+              <input type="tel" name="phone" placeholder="01XXXXXXXXX" required>
+            </label>
+            <label>
+              <span>نوع الجهاز</span>
+              <select name="device" required>
+                <option value="">اختر الجهاز</option>
+                <option>ثلاجة</option>
+                <option>غسالة</option>
+                <option>تكييف</option>
+                <option>شاشة</option>
+                <option>بوتاجاز</option>
+                <option>ميكروويف</option>
+              </select>
+            </label>
+            <label class="full">
+              <span>وصف المشكلة</span>
+              <textarea name="message" rows="5" placeholder="اشرح المشكلة باختصار" required></textarea>
+            </label>
+            <button class="btn btn--primary form-submit magnetic" type="submit">
+              <i class="fa-solid fa-paper-plane"></i>
+              إرسال الطلب
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="booking__aside reveal reveal--delay">
+          <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=900&q=85" alt="فني كهرباء محترف أثناء العمل">
+          <div>
+            <h3>متوسط زمن الاستجابة</h3>
+            <strong>18 دقيقة</strong>
+            <p>فريق الدعم يراجع طلبك فورًا ويرسل أقرب فني متاح.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">آراء العملاء</span>
+          <h2 id="reviews-title">تجارب حقيقية صنعت ثقة VoltFix</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>خدمة منظمة جدًا. الفني وصل في المعاد، شرح العطل، والثلاجة رجعت تشتغل بكفاءة ممتازة.</p>
+            <div class="reviewer">
+              <span>مريم حسن</span>
+              <small>صيانة ثلاجة</small>
+            </div>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>التجربة كلها Premium فعلًا. حجز سريع، متابعة محترمة، وإصلاح الغسالة تم في نفس الزيارة.</p>
+            <div class="reviewer">
+              <span>أحمد سامي</span>
+              <small>صيانة غسالة</small>
+            </div>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>أعجبني وضوح التكلفة قبل الشغل. التكييف بقى أهدأ والتبريد أفضل من الأول.</p>
+            <div class="reviewer">
+              <span>نورا علي</span>
+              <small>صيانة تكييف</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__layout">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">أسئلة متكررة</h2>
+        </div>
+        <div class="accordion reveal">
+          <div class="faq-item active">
+            <button type="button">هل توجد ضمانات على الصيانة؟ <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>نعم، يتم تقديم ضمان مكتوب حسب نوع العطل وقطع الغيار المستخدمة.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button">هل الخدمة متاحة في نفس اليوم؟ <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>في أغلب المناطق نعم، ويتم تحديد أقرب موعد متاح بعد إرسال الطلب مباشرة.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button">هل يتم تحديد التكلفة قبل الإصلاح؟ <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>بالتأكيد، الفني يوضح التشخيص والتكلفة قبل بدء أي عملية إصلاح.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button">هل تستخدمون قطع غيار أصلية؟ <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>نوفر قطع غيار أصلية أو بدائل معتمدة حسب توفرها وميزانية العميل.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="brand" href="#top">
+          <span class="brand__mark"><i class="fa-solid fa-bolt"></i></span>
+          <span>VoltFix</span>
+        </a>
+        <p>شركة صيانة أجهزة كهربائية منزلية بتجربة حديثة، دعم مستمر، ومعايير جودة عالية.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <a href="#services">الخدمات</a>
+        <a href="#why">لماذا VoltFix</a>
+        <a href="#booking">احجز الآن</a>
+        <a href="#faq">الأسئلة</a>
+      </div>
+      <div>
+        <h3>تواصل معنا</h3>
+        <p><i class="fa-solid fa-phone"></i> 19000</p>
+        <p><i class="fa-solid fa-envelope"></i> hello@voltfix.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> خدمة منزلية داخل المدينة</p>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 VoltFix. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
